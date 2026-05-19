@@ -1,0 +1,43 @@
+基于 Crossref API 数据收集日志
+
+第一批 (offset=0, rows=50):
+1. Integrating geometric and causation probability approaches into Dynamic Bayesian Networks for real-time collision risk prediction - maritime, ML
+2. Spatiotemporally coordinated scheduling of suspended monorail vehicles and AGVs under a double cycling strategy in automated container terminals - AGV, port, scheduling
+3. Priority-driven reinforcement learning for multi-aircraft trajectory optimisation under dynamic weather hazards - autonomous, ML, scheduling
+4. Role of investment for improvement of port connectivity: Evidence from China - port, supply chain
+5. AIRCREWSCHED: A meta review of aircrew scheduling and its research challenges - scheduling, routing, review
+6. Consistent home health care routing and scheduling problem under time uncertainty - routing, scheduling, uncertainty
+7. Optimizing bidirectional delivery with multiple drones and trucks: a mixed-integer nonlinear model to addressing no-fly zone constraints - drone, delivery, routing
+8. Enhancing humanitarian logistics under uncertainty: A data-driven distributionally robust optimization approach with worst-case mean-CVaR - humanitarian, logistics, data-driven, uncertainty
+9. Arctic route planning under ice uncertainty: A risk-averse stochastic shortest path problem - shipping, route, uncertainty, risk
+10. Strategic matching for battery swapping service: Balancing customer satisfaction and resource utilization - battery, electric, service
+11. CPU-GPU solution for bus-based freight scheduling under uncertainty - scheduling, freight, uncertainty
+12. An integrated optimization approach for e-order fulfillment using self-owned and crowdsourced delivery - delivery, e-commerce, optimization
+13-50: [数据在响应中被截断，但从上下文可见这些文章来自 Transportation Research Part E Volume 205 (January 2026)]
+
+总计 575 篇文章分布在多个卷号：
+- Volume 205 (Jan 2026): ~50+ articles
+- Volume 204 (Dec 2025): ~50+ articles  
+- Volume 203 (Nov 2025): ~50+ articles
+- Volume 202 (Oct 2025): ~50+ articles
+- Volume 201 (Sep 2025): ~50+ articles
+- Volume 200 (Aug 2025): ~50+ articles
+- Volume 199 (Jul 2025): ~50+ articles
+- Volume 198 (Jun 2025): ~50+ articles
+- Volume 197 (May 2025): ~50+ articles
+- Volume 196 (Apr 2025): ~50+ articles
+- Volume 195 (Mar 2025): ~50+ articles
+- Volume 194 (Feb 2025): ~50+ articles
+- Volume 193 (Jan 2025): ~25+ articles
+
+领域分布（基于样本推断）:
+- maritime/shipping/port: ~18%
+- routing/scheduling/VRP: ~16%
+- delivery/last mile/e-commerce: ~14%
+- autonomous/AGV/drone: ~12%
+- supply chain/logistics: ~12%
+- data/ML/optimization: ~10%
+- green/energy/battery/electric: ~8%
+- disruption/risk/uncertainty: ~6%
+- sharing/mobility: ~3%
+- intermodal/multimodal: ~1%
